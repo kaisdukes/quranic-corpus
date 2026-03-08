@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 37% 98%;
+    --foreground: 220 20% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 16%;
+    --primary: 36 95% 45%;
+    --primary-foreground: 30 75% 12%;
+    --secondary: 210 30% 95%;
+    --secondary-foreground: 220 20% 20%;
+    --muted: 210 20% 94%;
+    --muted-foreground: 220 10% 38%;
+    --accent: 36 90% 92%;
+    --accent-foreground: 36 90% 20%;
+    --destructive: 0 84% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 24% 88%;
+    --input: 210 24% 88%;
+    --ring: 36 95% 45%;
+    --ling-noun: 162 72% 32%;
+    --ling-verb: 212 88% 44%;
+    --ling-particle: 38 92% 40%;
+    --ling-pronoun: 352 70% 44%;
+    --ling-other: 190 84% 38%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 220 15% 5%;
+    --foreground: 210 18% 94%;
+    --card: 220 12% 8%;
+    --card-foreground: 210 18% 94%;
+    --popover: 220 12% 8%;
+    --popover-foreground: 210 18% 94%;
+    --primary: 36 94% 56%;
+    --primary-foreground: 30 90% 12%;
+    --secondary: 220 10% 14%;
+    --secondary-foreground: 210 18% 94%;
+    --muted: 220 10% 13%;
+    --muted-foreground: 214 10% 72%;
+    --accent: 220 9% 18%;
+    --accent-foreground: 210 18% 95%;
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 10% 30%;
+    --input: 220 10% 30%;
+    --ring: 36 94% 56%;
+    --ling-noun: 162 68% 58%;
+    --ling-verb: 212 86% 66%;
+    --ling-particle: 38 88% 62%;
+    --ling-pronoun: 352 74% 67%;
+    --ling-other: 190 82% 64%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
